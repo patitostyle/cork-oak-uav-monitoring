@@ -1,20 +1,9 @@
-# Reproducibility limitations and unresolved confirmations
+# Reproducibility limitations 
 
 The public archive is code-only. Independent reproduction of empirical figures,
 thresholds, fitted classifiers or intervals requires authorised private inputs.
 No successful end-to-end refit is claimed for this portable preparation. No new
 experiments or synthetic datasets were run to create it.
-
-## Confirmations still required
-
-- Author/institutional permission to distribute the recovered code and the final
-  software licence. Proposed BSD 3-Clause is not applied.
-- Final author names/order, repository URL and eventual genuine release DOI.
-- Exact historical joblib/openpyxl versions, complete compiled GDAL/QGIS stack and
-  platform lockfile. Recorded versions are distinguished from current audit tools.
-- Review extraction against the private processing reports and scene manifest.
-  Raster alignment, thermal calibration, manual crown delineation and reference
-  assignment are external prerequisites, not automated checks proving calibration.
 
 ## Scope of verification
 
