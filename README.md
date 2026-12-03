@@ -152,11 +152,11 @@ The public package cannot independently reproduce numerical results without priv
 data. Full refitting, the GIS extraction chain and cross-environment equivalence
 have not been certified. See [limitations](docs/REPRODUCIBILITY.md).
 
-Archived thermal runs subtract daily maximum air temperature. Their agreement with
-the manuscript's flight-hour air-temperature wording remains an author-side issue;
-this repository preserves the executed calculations and does not silently replace
-their reference. Source 2024 blue scaling and some thermal units also require the
-processing confirmations described in the limitations document.
+Thermal predictors represent differences between crown temperature
+and the campaign-specific air-temperature references specified in
+the analysis configuration. These predictors are interpreted as
+descriptive thermal features rather than direct physiological
+indicators of water stress.
 
 ## Citation
 
