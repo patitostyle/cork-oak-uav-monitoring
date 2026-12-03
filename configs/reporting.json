@@ -1,0 +1,17 @@
+{
+  "output": "results/private/displays",
+  "inputs": {
+    "source_predictors": "data/private/source_predictors.xlsx",
+    "source_reference": "data/private/source_reference.csv",
+    "target_predictors": "data/private/target_predictors.csv",
+    "source_predictions": "data/private/nested_predictions.csv",
+    "original_predictions": "data/private/original_predictions.csv",
+    "local_predictions": "data/private/local_predictions.csv",
+    "spatial_metrics_30m": "data/private/spatial_metrics_30m.csv",
+    "spatial_comparisons_30m": "data/private/spatial_comparisons_30m.csv",
+    "spatial_comparisons_all": "data/private/spatial_comparisons_all.csv",
+    "local_metrics": "data/private/local_metrics.csv",
+    "archived_rules": "data/private/archived_rules.txt",
+    "acquisitions": "data/private/acquisition_metadata.csv"
+  }
+}

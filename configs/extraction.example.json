@@ -1,0 +1,29 @@
+{
+  "output": "results/private/extraction",
+  "campaigns": [
+    {
+      "site": "target",
+      "year": 2026,
+      "crowns": "data/private/crowns.gpkg",
+      "layer": "crowns",
+      "thermal_unit": "pending",
+      "parts": {
+        "1": {
+          "date": "YYYY-MM-DD",
+          "bands": {
+            "red": "data/private/rasters/red.tif",
+            "green": "data/private/rasters/green.tif",
+            "blue": "data/private/rasters/blue.tif",
+            "nir": "data/private/rasters/nir.tif",
+            "red edge": "data/private/rasters/red_edge.tif"
+          },
+          "rgb_vrt": "data/private/rasters/rgb.vrt",
+          "thermal": "data/private/rasters/thermal.tif",
+          "blue_divisor": 1,
+          "colour_status": "ok",
+          "identification_notes": {}
+        }
+      }
+    }
+  ]
+}

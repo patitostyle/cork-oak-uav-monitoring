@@ -1,0 +1,10 @@
+# Versions verified in the archived analysis/build metadata.
+numpy==2.1.3
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+# Required by the actual scripts; exact historical versions were not recorded.
+joblib
+openpyxl
+# GDAL 3.11.3 was recorded for extraction. Use matching system/QGIS bindings;
+# installing a generic pip GDAL wheel does not establish a compatible GIS stack.

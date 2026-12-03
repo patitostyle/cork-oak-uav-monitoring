@@ -1,0 +1,84 @@
+{
+  "paths": {
+    "source_predictors": "data/private/source_predictors.xlsx",
+    "source_reference": "data/private/source_reference.csv",
+    "target_predictors": "data/private/target_predictors.csv",
+    "source_coordinates": "data/private/source_coordinates.csv",
+    "target_coordinates": "data/private/target_coordinates.csv",
+    "original_models": "results/private/original_models",
+    "original_predictions": "data/private/original_predictions.csv",
+    "local_predictions": "data/private/local_predictions.csv",
+    "nested_predictions": "data/private/nested_predictions.csv",
+    "paired_comparisons": "data/private/paired_comparisons.csv",
+    "results": "results/private"
+  },
+  "cohorts": {
+    "include_expanded": true
+  },
+  "models": {
+    "n_trees": 300,
+    "n_jobs": -1,
+    "outer_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "inner_seed": 42,
+    "rf_depths": [
+      3,
+      4
+    ],
+    "dt_depths": [
+      2,
+      3
+    ],
+    "minimum_leaf_sizes": [
+      3,
+      5
+    ]
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20261201,
+    "block_sizes_m": [
+      15,
+      30,
+      60
+    ],
+    "origin_shifts": [
+      [
+        0,
+        0
+      ],
+      [
+        0.5,
+        0
+      ],
+      [
+        0,
+        0.5
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "reference_block_m": 30
+  },
+  "thermal": {
+    "reference_kind": "daily_maximum_air_temperature",
+    "reference_C": {
+      "2024": null,
+      "2025": null,
+      "2026": null
+    },
+    "note": "Supply the three archived daily-maximum values privately. No meteorological observations are distributed."
+  }
+}

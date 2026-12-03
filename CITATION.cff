@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite this research software. The associated manuscript is unpublished; publication metadata will be added when available."
+title: "Cork-oak UAV monitoring: analysis code"
+type: software
+version: 0.1.0
+abstract: "Code supporting The value of repeated UAV observations and limits to cross-site transfer of visual crown-condition classification in cork oak. No research datasets or fitted models are distributed."
+authors:
+  - family-names: "Hernández Ludeña"
+    given-names: "Patricio Alonso"
+  - family-names: "Fernández Piñar"
+    given-names: "Carlos"
+  - family-names: "Raimundo"
+    given-names: "Javier"
+  - family-names: "Herrero Tejedor"
+    given-names: "Tomás Ramón"
+  - family-names: "Pérez Martin"
+    given-names: "Enrique"
+  - family-names: "López de Herrera"
+    given-names: "Juan"
+keywords:
+  - cork oak
+  - UAV
+  - crown condition
+  - spatial cross-validation
+  - transferability
+# Author names/order follow the current manuscript and require final author approval.
+# No DOI, repository URL, publication date or software licence has been invented.
