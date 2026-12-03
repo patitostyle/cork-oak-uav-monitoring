@@ -52,7 +52,7 @@ cork-oak-uav-monitoring/
   docs/                  # methods, execution and reproducibility limits
   requirements.txt
   CITATION.cff
-  LICENSING.md           # proposed licence; no grant applied
+  LICENSE                # MIT licence
 ```
 
 ## Software requirements and installation
@@ -158,10 +158,10 @@ this repository preserves the executed calculations and does not silently replac
 their reference. Source 2024 blue scaling and some thermal units also require the
 processing confirmations described in the limitations document.
 
-## Citation and release
+## Citation
 
-Use `CITATION.cff` for the software attribution. The manuscript title and provisional
-software version identify this preparation; add the repository URL and a genuine
-release/archive DOI only when they exist. Confirm author names/order before release.
-BSD 3-Clause is proposed in `LICENSING.md`, but no licence has been applied pending
-distribution authorisation. No repository has been published automatically.
+Citation metadata are provided in [CITATION.cff](CITATION.cff). The associated manuscript is currently unpublished. Publication details and any archival DOI will be added when available.
+
+## Licence
+
+The source code is distributed under the [MIT License](LICENSE). This licence applies to the code only. The research datasets are not included and remain subject to the data-access restrictions described above.
