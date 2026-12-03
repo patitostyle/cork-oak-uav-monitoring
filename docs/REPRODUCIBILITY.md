@@ -12,12 +12,6 @@ experiments or synthetic datasets were run to create it.
 - Final author names/order, repository URL and eventual genuine release DOI.
 - Exact historical joblib/openpyxl versions, complete compiled GDAL/QGIS stack and
   platform lockfile. Recorded versions are distinguished from current audit tools.
-- Reconcile flight-hour air-temperature wording with archived calculations using
-  daily maxima. Configured offsets reproduce those calculations; no unrecorded
-  hourly estimate or CWSI has been introduced.
-- Confirm the source2024 plot-specific blue scaling and thermal product units.
-  These processing issues predate refactoring; the nine candidate indices do not
-  use blue, but some exported visible-band features do.
 - Review extraction against the private processing reports and scene manifest.
   Raster alignment, thermal calibration, manual crown delineation and reference
   assignment are external prerequisites, not automated checks proving calibration.
